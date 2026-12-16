@@ -1,0 +1,10 @@
+--- a/net/minecraft/world/level/levelgen/BitRandomSource.java
++++ b/net/minecraft/world/level/levelgen/BitRandomSource.java
+@@ -56,6 +_,6 @@
+         int upper = this.next(26);
+         int lower = this.next(27);
+         long combined = ((long)upper << 27) + lower;
+-        return combined * 1.110223E-16F;
++        return combined * 0x1.0p-53;
+     }
+ }
