@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/level/levelgen/XoroshiroRandomSource.java
++++ b/net/minecraft/world/level/levelgen/XoroshiroRandomSource.java
+@@ -90,7 +_,7 @@
+ 
+     @Override
+     public double nextDouble() {
+-        return this.nextBits(53) * 1.110223E-16F;
++        return this.nextBits(53) * 0x1.0p-53;
+     }
+ 
+     @Override
